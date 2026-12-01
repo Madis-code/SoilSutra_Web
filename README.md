@@ -44,7 +44,7 @@ The header has an English | हिन्दी switch. English lives at `/`, Hin
 - **Pages** (`about`, `how-we-check`, home text, Guides intro) have a `.hi.md` twin next to the English file. Edit them as plain Markdown.
 - **Articles** are translated one at a time (below). Until an article has a Hindi version, the Hindi Guides page still lists it, marked "English only", and links to the English page. Nothing is hidden and nothing is machine-translated on the fly.
 - The switch remembers the last choice in the browser, and only uses it for someone arriving from outside the site, so a link to the English original always opens in English.
-- Translations are stored as reviewed files, never produced in the browser. The SoilSutra_Agent can open a Hindi draft PR for an approved English article, but a Hindi-speaking human must check its meaning and fluency before it is approved or published.
+- Translations are stored as files, never produced in the browser. The SoilSutra_Agent can open a Hindi PR for an approved English article. A Hindi-speaking human must check its meaning and fluency before merging; the PR is the publication gate.
 
 ### Translating an article
 
@@ -59,7 +59,7 @@ The header has an English | हिन्दी switch. English lives at `/`, Hin
 
 The check proves the mechanical things: sources and quotes untouched, numbers unchanged, every sentence cited, nothing left in English, nothing added. It cannot prove the Hindi reads well. That is your reading. `python tools/test_check_translation.py` tests the check itself.
 
-The SoilSutra_Agent creates Hindi translation drafts with the existing OpenAI configuration. It selects only approved English articles with no Hindi companion, preserves source metadata and quotations, and opens a PR after the strict mechanical check passes. The PR still needs a Hindi-speaking human review; the draft remains unpublished until explicitly approved. The website PR workflow and deploy workflow both run the translation checker.
+The SoilSutra_Agent creates Hindi translations with the existing OpenAI configuration. It selects only approved English articles with no Hindi companion, preserves source metadata and quotations, and opens a PR after the strict mechanical check passes. Automated translations start with `status: approved` and `draft: false`; that does not publish a file from the PR branch. A Hindi-speaking human must review meaning and fluency before merging, and merging publishes it. No front-matter edits are needed after review. The website PR workflow and deploy workflow both run the translation checker.
 
 ## Rules for this public repo
 
