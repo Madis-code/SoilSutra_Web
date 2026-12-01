@@ -1,8 +1,8 @@
 ---
 title: "नमी, तापमान, pH और हवा के संचार का नियंत्रण"
 topic: "process-control"
-status: draft
-draft: true
+status: approved
+draft: false
 updated: 2026-12-01
 confidence: high
 sources: 6
