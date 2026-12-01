@@ -1,6 +1,6 @@
 ---
 title: "Earthworm species for vermicomposting"
-topic: "worm_species"
+topic: "worm-species"
 status: approved
 draft: false
 updated: 2026-12-01
