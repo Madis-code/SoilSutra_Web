@@ -1,8 +1,8 @@
 ---
 title: "केंचुओं के लिए आहार सामग्री"
 topic: "feedstock"
-status: draft
-draft: true
+status: approved
+draft: false
 updated: 2026-11-10
 confidence: high
 sources: 5
