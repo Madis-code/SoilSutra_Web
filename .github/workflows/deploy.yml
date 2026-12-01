@@ -51,7 +51,7 @@ jobs:
         id: pages
 
       - name: Build
-        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        run: hugo --gc --minify
 
       - uses: actions/upload-pages-artifact@v3
         with:
