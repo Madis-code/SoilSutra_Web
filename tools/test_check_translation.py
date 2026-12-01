@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Tests for check_translation.py. Run:  python tools/test_check_translation.py
 Each test copies the real articles to a temp folder, breaks one thing, and expects the checker to notice."""
+import re
 import shutil
 import subprocess
 import sys
@@ -21,6 +22,12 @@ class Case(unittest.TestCase):
         for name in ("feedstock.md", "feedstock.hi.md"):
             shutil.copy(REPO / "content" / "articles" / name, art / name)
         self.en, self.hi = art / "feedstock.md", art / "feedstock.hi.md"
+        text = self.hi.read_text(encoding="utf-8")
+        text, status_matches = re.subn(r"(?m)^status: (?:draft|approved)$", "status: draft", text, count=1)
+        text, draft_matches = re.subn(r"(?m)^draft: (?:true|false)$", "draft: true", text, count=1)
+        self.assertEqual(status_matches, 1)
+        self.assertEqual(draft_matches, 1)
+        self.hi.write_text(text, encoding="utf-8")
 
     def tearDown(self):
         shutil.rmtree(self.tmp)
