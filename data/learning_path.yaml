@@ -28,8 +28,8 @@ stages:
     level: beginner
     title: { en: "Setup", hi: "सेटअप" }
     blurb:
-      en: "Choosing a system, preparing bedding and a site, and starting your first batch."
-      hi: "सिस्टम चुनना, बिछावन और जगह तैयार करना, और अपना पहला बैच शुरू करना।"
+      en: "Choosing a system, preparing bedding and a site, and starting household or small-scale beds."
+      hi: "सिस्टम चुनना, बिछावन और जगह तैयार करना, और घरेलू या छोटे स्तर के बेड शुरू करना।"
     topics:
       - key: system-types
         title: { en: "Choosing a system: bins, beds and flow-through", hi: "सिस्टम चुनना: डिब्बे, बेड और फ़्लो-थ्रू" }
@@ -37,6 +37,8 @@ stages:
         title: { en: "Bedding", hi: "बिछावन" }
       - key: site-and-climate
         title: { en: "Site, shade and climate", hi: "जगह, छाँव और जलवायु" }
+      - key: household-urban-systems
+        title: { en: "Household, urban and institutional systems", hi: "घरेलू, शहरी और संस्थागत सिस्टम" }
       - key: first-batch
         title: { en: "Starting your first batch", hi: "अपना पहला बैच शुरू करना" }
 
@@ -61,6 +63,8 @@ stages:
       en: "Keeping the bed healthy day to day, and fixing it when it is not."
       hi: "बेड को रोज़ स्वस्थ रखना, और गड़बड़ होने पर उसे ठीक करना।"
     topics:
+      - key: process-control
+        title: { en: "Process control overview", hi: "प्रक्रिया नियंत्रण का परिचय" }
       - key: moisture
         title: { en: "Moisture", hi: "नमी" }
       - key: temperature
@@ -87,13 +91,21 @@ stages:
         title: { en: "Using vermicompost on crops", hi: "फसलों में वर्मीकम्पोस्ट का उपयोग" }
       - key: liquid-extracts
         title: { en: "Liquid extracts", hi: "तरल अर्क" }
+      - key: harvest-packaging
+        title: { en: "Harvesting, curing and packaging", hi: "खाद निकालना, पकाना और पैकेजिंग" }
+      - key: horticulture
+        title: { en: "Horticulture and nursery use", hi: "बागवानी और नर्सरी में उपयोग" }
+      - key: field-crops
+        title: { en: "Field crops and application rates", hi: "खेत की फसलें और उपयोग की मात्रा" }
+      - key: crop-yield-soil-health
+        title: { en: "Crop yield and soil health", hi: "फसल की पैदावार और मिट्टी का स्वास्थ्य" }
 
   - slug: scale
     level: advanced
     title: { en: "Scale and automation", hi: "विस्तार और स्वचालन" }
     blurb:
-      en: "Moving from a few bins to a production line, and what to measure and automate."
-      hi: "कुछ डिब्बों से उत्पादन लाइन तक पहुँचना, और क्या मापें व स्वचालित करें।"
+      en: "Moving from a few bins to a production line, what to measure and automate, and the environmental impact at scale."
+      hi: "कुछ डिब्बों से उत्पादन लाइन तक पहुँचना, क्या मापें व स्वचालित करें, और बड़े स्तर पर पर्यावरणीय प्रभाव।"
     topics:
       - key: commercial-systems
         title: { en: "Commercial systems", hi: "व्यावसायिक सिस्टम" }
@@ -103,6 +115,8 @@ stages:
         title: { en: "Automation and control", hi: "स्वचालन और नियंत्रण" }
       - key: economics
         title: { en: "Costs and economics", hi: "लागत और अर्थशास्त्र" }
+      - key: environmental-impact
+        title: { en: "Environmental impact", hi: "पर्यावरणीय प्रभाव" }
 
   - slug: quality
     level: advanced
@@ -133,7 +147,11 @@ stages:
         title: { en: "Organic matter and humic substances", hi: "कार्बनिक पदार्थ और ह्यूमिक पदार्थ" }
       - key: microbial-communities
         title: { en: "Microbial communities", hi: "सूक्ष्मजीव समुदाय" }
+      - key: bioactive-components
+        title: { en: "Bioactive components", hi: "जैव सक्रिय घटक" }
       - key: enzymes-hormones
         title: { en: "Enzymes and plant growth regulators", hi: "एंज़ाइम और पौध वृद्धि नियामक" }
       - key: nutrient-transformations
         title: { en: "Nutrient transformations during vermicomposting", hi: "वर्मीकम्पोस्टिंग के दौरान पोषक तत्वों का रूपांतरण" }
+      - key: recent-research
+        title: { en: "Recent research and innovations", hi: "नवीनतम शोध और नवाचार" }
