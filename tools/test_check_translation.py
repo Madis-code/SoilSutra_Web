@@ -98,6 +98,10 @@ class Case(unittest.TestCase):
                     "Eisenia fetida can thrive at feedstock C:N ratios around 50:1, compared with 25:1-30:1 for traditional composting. [2](#s2)",
                     "no Devanagari")
 
+    def test_untranslated_title(self):
+        self.broken('title: "केंचुओं के लिए आहार सामग्री"', 'title: "Food for worms"',
+                    "title is empty or not translated")
+
     def test_stale_translation(self):
         self.edit(self.en, "updated: 2026-11-10", "updated: 2026-12-01")
         self.go_live()

@@ -103,7 +103,7 @@ def check_pair(en_path: Path, tr_path: Path, lang: str):
         if numbers(str(a.get("finding", ""))) != numbers(finding):
             add(f"reference {i}: numbers in finding differ from English "
                 f"({sorted(numbers(str(a.get('finding', ''))).elements())} vs {sorted(numbers(finding).elements())})")
-    for k in ("summary", "lede"):
+    for k in ("title", "summary", "lede"):
         v = str(tr_fm.get(k, ""))
         if not DEVANAGARI_RE.search(v):
             add(f"{k} is empty or not translated")

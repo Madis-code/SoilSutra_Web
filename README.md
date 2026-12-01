@@ -44,7 +44,7 @@ The header has an English | हिन्दी switch. English lives at `/`, Hin
 - **Pages** (`about`, `how-we-check`, home text, Guides intro) have a `.hi.md` twin next to the English file. Edit them as plain Markdown.
 - **Articles** are translated one at a time (below). Until an article has a Hindi version, the Hindi Guides page still lists it, marked "English only", and links to the English page. Nothing is hidden and nothing is machine-translated on the fly.
 - The switch remembers the last choice in the browser, and only uses it for someone arriving from outside the site, so a link to the English original always opens in English.
-- Why not an automatic browser translation: it would also rewrite the exact quotes from sources and could change a number, and nobody can review what it produces. A translation here is a file you read before it ships.
+- Translations are stored as reviewed files, never produced in the browser. The SoilSutra_Agent can open a Hindi draft PR for an approved English article, but a Hindi-speaking human must check its meaning and fluency before it is approved or published.
 
 ### Translating an article
 
@@ -53,13 +53,13 @@ The header has an English | हिन्दी switch. English lives at `/`, Hin
 3. Translate only: `title`, `summary`, `lede`, each reference's `finding`, and the body (headings and sentences).
    Copy everything else unchanged: `topic`, `updated`, `confidence`, `sources`, `lede_refs`, and every reference's `n`, `title`, `url`, `host` and **`quote`**. Quotes stay in the source's own English words.
 4. Keep every `[n](#sn)` marker at the end of its sentence. Keep numbers as 0-9 digits (50:1, 12 to 24).
-5. Run `python tools/check_translation.py` (needs `pip install pyyaml`). While the file is a draft it only warns; fix every warning.
+5. Run `python tools/check_translation.py --strict` (needs `pip install pyyaml`). Draft PRs are checked strictly too; fix every warning.
 6. Read it. When you are happy, change `status: approved` and `draft: false`, commit and push.
 7. If the English article is updated later, its `updated` date changes and the check fails until the Hindi is redone from the new English and given the same date. A stale translation cannot go live.
 
 The check proves the mechanical things: sources and quotes untouched, numbers unchanged, every sentence cited, nothing left in English, nothing added. It cannot prove the Hindi reads well. That is your reading. `python tools/test_check_translation.py` tests the check itself.
 
-The agent (SoilSutra_Agent) stays English only. It never produces or stores Hindi.
+The SoilSutra_Agent creates Hindi translation drafts with the existing OpenAI configuration. It selects only approved English articles with no Hindi companion, preserves source metadata and quotations, and opens a PR after the strict mechanical check passes. The PR still needs a Hindi-speaking human review; the draft remains unpublished until explicitly approved. The website PR workflow and deploy workflow both run the translation checker.
 
 ## Rules for this public repo
 
