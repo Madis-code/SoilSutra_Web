@@ -1,19 +1,19 @@
 ---
-title: "Vermicompost rates in horticulture media"
+title: "Vermicompost in potting media and greenhouse crops"
 topic: "horticulture"
 status: approved
 draft: false
 updated: 2026-12-24
 confidence: high
-sources: 6
+sources: 8
 lang: en
-summary: "Reported vermicompost rates differ by crop, growing setting and media."
-lede: "Reported vermicompost rates differ by crop, growing setting and media."
-lede_refs: [1, 2, 3, 4, 5, 6]
+summary: "Reported rates differ by crop, growing setting, and measurement method."
+lede: "Reported rates differ by crop, growing setting, and measurement method."
+lede_refs: [2, 3, 4, 5, 6, 7, 8]
 reviewer: "agent"
 reviewer_model: "gpt-6.1-terra"
 review_status: "approve"
-review_note: "The draft accurately reflects the cited findings and distinguishes the different reported rates and settings."
+review_note: "The draft accurately reflects the cited findings and distinguishes their growing contexts and measurement methods."
 references:
   - n: 1
     title: "pmc.ncbi.nlm.nih.gov"
@@ -40,28 +40,40 @@ references:
     finding: "In greenhouse tomato production, 3% vermicompost increased yield by up to 32.56% and performed better than 5% vermicompost."
     quote: "Moreover, in our study, the application of 3% vermicompost (equivalent to 16,200 kg·hm−2) increased tomato yield by up to 32.56%, which was better than the 5% vermicompost treatment"
   - n: 5
+    title: "hort.cornell.edu"
+    url: "https://hort.cornell.edu/greenhouse/crops/organic-resources/Greenhouse%20Grower%20Vermicompost.pdf"
+    host: "hort.cornell.edu"
+    finding: "Try vermicompost at a 5-percent rate for flowers and light-feeding vegetables and 10 percent for heavy-feeding vegetables."
+    quote: "We suggest trying vermicompost at a 5-percent rate for flowers and light-feeding vegetables and 10 percent for heavy feeding vegetables."
+  - n: 6
     title: "news.siu.edu"
     url: "https://news.siu.edu/2009/07/071709kcj9047.php"
     host: "news.siu.edu"
     finding: "For tomatoes, 15 to 16 tons of vermicompost per acre produced the best yields, while 7 tons per acre still gave a growth boost."
     quote: "fertilizer in growing tomatoes. This year, they’ve found that applying 15 to 16 tons of vermicompost per acre (about 125 pounds per 100-foot row) produced the best yields, though they got a growth boost from as little as 7 tons per acre (about 60 pounds per hundred feet of row)."
-  - n: 6
-    title: "frontiersin.org"
-    url: "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1348073/full"
-    host: "frontiersin.org"
-    finding: "In a willow compost mixture, raising vermicompost from 25% to 50% reduced average plant lateral spread by 20.4% and height by 9.2%."
-    quote: "Specifically, when vermicompost constituted 50% of the mixture with willow compost, the average lateral spread and height of plants were 20.4% and 9.2% lower, respectively, compared to the 25% vermicompost mixture."
+  - n: 7
+    title: "pubmed.ncbi.nlm.nih.gov"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38931039/"
+    host: "pubmed.ncbi.nlm.nih.gov"
+    finding: "For potted vegetable soybeans, 2% w/w soil amendment was the appropriate vermicompost rate for promoting growth and yield."
+    quote: "Applying vermicompost at 2% w/w through soil amendment was the appropriate rate for promoting the growth and yield of potted vegetable soybeans."
+  - n: 8
+    title: "pmc.ncbi.nlm.nih.gov"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3918732/"
+    host: "pmc.ncbi.nlm.nih.gov"
+    finding: "In greenhouse soil, 20 to 40% (m/m) vermicompost produced appreciable plant growth, while larger proportions provided no additional benefits."
+    quote: "In experiments performed in a greenhouse, appreciable vegetal growth was verified when the percentage of vermicompost in soil was in the range of 20 to 40% (m/m), but larger proportions of this humified material did not offer additional benefits."
 ---
-Reported vermicompost rates differ by crop, growing setting and media. [1](#s1) [2](#s2) [3](#s3) [4](#s4) [5](#s5) [6](#s6)
+Reported rates differ by crop, growing setting, and measurement method. [2](#s2) [3](#s3) [4](#s4) [5](#s5) [6](#s6) [7](#s7) [8](#s8)
 
-## Potting media
+## Potting media mixes
 
-For potting media, mix 20%–25% vermicompost by volume evenly with the other media. [2](#s2) For the Selva cultivar, yields did not differ significantly between perlite and peat moss at 50:50 and perlite and vermicompost at 70:30. [1](#s1)
+For potting media, mix 20%–25% vermicompost by volume evenly with the other media. [2](#s2) For the Selva cultivar, yields did not differ significantly between perlite and peat moss at 50:50 and perlite and vermicompost at 70:30. [1](#s1) For greenhouse-acclimatized banana plants, vermicompost, vermiculite and sand at 33.3% for each gave the best vegetative-growth results. [3](#s3)
 
-## Greenhouse crops
+## Rates for crops
 
-For greenhouse-acclimatized banana plants, vermicompost, vermiculite and sand at 33.3% for each gave the best vegetative-growth results. [3](#s3) In greenhouse tomato production, 3% vermicompost increased yield by up to 32.56% and performed better than 5% vermicompost. [4](#s4)
+Try vermicompost at a 5-percent rate for flowers and light-feeding vegetables and 10 percent for heavy-feeding vegetables. [5](#s5) For potted vegetable soybeans, 2% weight by weight (w/w) soil amendment was the appropriate vermicompost rate for promoting growth and yield. [7](#s7) For tomatoes, 15 to 16 tons of vermicompost per acre produced the best yields, while 7 tons per acre still gave a growth boost. [6](#s6)
 
-## Other reported results
+## Greenhouse findings
 
-In the reported tomato result, 15 to 16 tons of vermicompost per acre produced the best yields, while 7 tons per acre still gave a growth boost. [5](#s5) The greenhouse tomato result used percentages, while the other tomato result used tons per acre. [4](#s4) [5](#s5) In a willow compost mixture, raising vermicompost from 25% to 50% reduced average plant lateral spread by 20.4% and height by 9.2%. [6](#s6)
+In greenhouse tomato production, 3% vermicompost increased yield by up to 32.56% and performed better than 5% vermicompost. [4](#s4) In greenhouse soil, 20 to 40% mass by mass (m/m) vermicompost produced appreciable plant growth, while larger proportions provided no additional benefits. [8](#s8) These findings have different conditions: one covers greenhouse tomato production, while the other covers greenhouse soil. [4](#s4) [8](#s8)
