@@ -1,19 +1,19 @@
 ---
-title: "Nutrients and batch variation"
+title: "Vermicompost nutrient ranges and why they vary"
 topic: "nutrient-content"
 status: approved
 draft: false
-updated: 2026-12-01
+updated: 2027-01-02
 confidence: high
-sources: 5
+sources: 9
 lang: en
-summary: "Feedstock type and the production process can make vermicompost nutrient concentrations highly variable. Published ranges are not a guaranteed composition for an individual batch."
-lede: "Feedstock type and the production process can make vermicompost nutrient concentrations highly variable."
-lede_refs: [3]
+summary: "Typical dry-weight ranges from North Carolina laboratory data are 1.2 - 2.1% nitrogen, 0.2 - 0.4% phosphorus, and 0.4 - 0.9% potassium. Nutrient levels vary with the starting materials and how the vermicompost is made, so published ranges may not match a particular batch."
+lede: "Typical dry-weight ranges from North Carolina laboratory data are 1.2 - 2.1% nitrogen, 0.2 - 0.4% phosphorus, and 0.4 - 0.9% potassium."
+lede_refs: [1]
 reviewer: "agent"
-reviewer_model: "gpt-5-mini"
+reviewer_model: "gpt-6.1-terra"
 review_status: "approve"
-review_note: "The draft accurately and cautiously presents nutrient, micronutrient, carbon and salinity ranges and the variability caveat, with each factual statement supported by the cited public findings. Wording is clear and avoids unsubstantiated advice. Safe to publish as a public-facing agricultural summary."
+review_note: "The draft accurately presents the findings, acknowledges variability, and includes the relevant guidance on interpreting electrical conductivity."
 references:
   - n: 1
     title: "ncagr.gov"
@@ -45,17 +45,45 @@ references:
     host: "extension.oregonstate.edu"
     finding: "When interpreting vermicompost salinity reports, account for the extraction method because compost EC measured in a 1:5 extract is two to five times lower than in a saturated extract."
     quote: "Because of greater dilution, the EC determined in a 1:5 extract will be two to five times lower than in a saturated extract."
+  - n: 6
+    title: "pubmed.ncbi.nlm.nih.gov"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36007568/"
+    host: "pubmed.ncbi.nlm.nih.gov"
+    finding: "Organic carbon content decreased by 18.3-38.7%, while secondary and micronutrient contents increased over the initial concentration."
+    quote: "The organic carbon content was decreased (18.3-38.7%), while secondary and micronutrient contents increased over the initial concentration."
+  - n: 7
+    title: "pmc.ncbi.nlm.nih.gov"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10251522/"
+    host: "pmc.ncbi.nlm.nih.gov"
+    finding: "A broad review reports average vermicompost N, P, K, and Mg contents of about 2.8%, 0.85%, 2.3%, and 0.38%, respectively, but says feedstock and treatments strongly affect nutrient content."
+    quote: "The resulting vermicompost constitutes N, P, K, and Mg amounts, on average, of about 2.8%, 0.85%, 2.3%, and 0.38%, respectively, though nutrient content strongly depends on vermicompost feedstock and treatments."
+  - n: 8
+    title: "frontiersin.org"
+    url: "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1914954/full"
+    host: "frontiersin.org"
+    finding: "Two vermicasts had Fe at 3,650 and 6,120 mg kg−1, Zn at 110 and 210 mg kg−1, Mn at 280 and 520 mg kg−1, Cu at 55 and 95 mg kg−1, and B at 28 and 62 mg kg−1."
+    quote: "Micronutrient concentrations in SVC1 and SVC2, respectively, were 3,650 and 6,120 mg kg−1 Fe, 110 and 210 mg kg−1 Zn, 280 and 520 mg kg−1 Mn, 55 and 95 mg kg−1 Cu, and 28 and 62 mg kg−1 B."
+  - n: 9
+    title: "ctahr.hawaii.edu"
+    url: "https://www.ctahr.hawaii.edu/huen/nvh/compost.pdf"
+    host: "ctahr.hawaii.edu"
+    finding: "Across 42 foodwaste vermicomposts, N ranged 0.89-4.59%, P ranged 0.06-2.06%, and K ranged 0.06-4.83%."
+    quote: "Method | Feedstocks | | # of Samples | | N | C:N | P | K | NO3-N | NH4-N\nVermicompost | Foodwaste | Mean | 42 | | 2.11% | 12:1 | 0.79% | 1.47% | 1672.2 | 141\n| | Range | | | 0.89-4.59% | 5.1-25.1 | 0.06-2.06% | 0.06-4.83% | 267-2986 | 2-969"
 ---
-Feedstock type and the production process can make vermicompost nutrient concentrations highly variable. [3](#s3) Published ranges are not a guaranteed composition for an individual batch. [3](#s3)
+Typical dry-weight ranges from North Carolina laboratory data are 1.2 - 2.1% nitrogen, 0.2 - 0.4% phosphorus, and 0.4 - 0.9% potassium. [1](#s1) Nutrient levels vary with the starting materials and how the vermicompost is made, so published ranges may not match a particular batch. [3](#s3) [7](#s7)
 
-## Main nutrients
+## How the main nutrient ranges compare
 
-North Carolina laboratory data give typical dry-weight N concentrations of 1.2 - 2.1%. [1](#s1) Typical dry-weight P concentrations are 0.2 - 0.4%, and K concentrations are 0.4 - 0.9%. [1](#s1)
+Across 42 food waste vermicomposts, the ranges were wider than the North Carolina ranges: 0.89-4.59% nitrogen, 0.06-2.06% phosphorus, and 0.06-4.83% potassium. [1](#s1) [9](#s9) A broad review reported averages of about 2.8% nitrogen, 0.85% phosphorus, and 2.3% potassium, each above the North Carolina ranges. [1](#s1) [7](#s7) The review also reported an average of about 0.38% magnesium. [7](#s7)
 
 ## Micronutrients
 
-North Carolina laboratory data give typical dry-weight Fe concentrations of 2600 - 10,500 mg/kg and Mn concentrations of 160 - 470 mg/kg. [2](#s2) Typical dry-weight Zn concentrations are 90 - 230 mg/kg, Cu concentrations are 20 - 50 mg/kg, and B concentrations are 10 - 30 mg/kg. [2](#s2)
+On a dry-weight basis, the North Carolina ranges were 2600 - 10,500 milligrams per kilogram for iron, 160 - 470 for manganese, and 90 - 230 for zinc. [2](#s2) The dry-weight ranges were 20 - 50 milligrams per kilogram for copper and 10 - 30 for boron. [2](#s2) Two other vermicasts had iron and zinc within those ranges, but their copper levels were higher at 55 and 95 milligrams per kilogram. [2](#s2) [8](#s8) One of those vermicasts also had manganese and boron above the North Carolina ranges, at 520 and 62 milligrams per kilogram. [2](#s2) [8](#s8)
 
-## Carbon and salinity
+## Organic carbon
 
-A study of crop-residue and cow-dung vermicompost measured organic carbon from 19.32 to 20.16%. [4](#s4) North Carolina laboratory data give typical vermicompost EC of 2.0 - 5.0 mS/cm. [1](#s1) The extraction method affects salinity reports. [5](#s5) Compost EC measured in a 1:5 extract is two to five times lower than in a saturated extract. [5](#s5)
+In vermicompost made from crop residues and cow dung, organic carbon ranged from 19.32 to 20.16%, with an average of 19.67%. [4](#s4) A separate finding reported a drop of 18.3-38.7% in organic carbon from its starting level, while secondary nutrients and micronutrients increased. [6](#s6)
+
+## Electrical conductivity and salt levels
+
+The North Carolina data give a typical electrical conductivity range of 2.0 - 5.0 millisiemens per centimeter. [1](#s1) When comparing salt levels, check the extraction method: for compost, electrical conductivity in a 1:5 extract is two to five times lower than in a saturated extract. [5](#s5)
