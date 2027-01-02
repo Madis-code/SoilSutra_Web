@@ -5,15 +5,15 @@ status: approved
 draft: false
 updated: 2027-01-02
 confidence: high
-sources: 7
+sources: 8
 lang: en
-summary: "Trials compared Eudrilus eugeniae and Perionyx excavatus using ground rice straw in one trial and water hyacinth and cow dung in another."
-lede: "Trials compared Eudrilus eugeniae and Perionyx excavatus using ground rice straw in one trial and water hyacinth and cow dung in another."
-lede_refs: [3, 5]
+summary: "Composting worm species differ in how fast they work and in the temperatures they can take."
+lede: "Composting worm species differ in how fast they work and in the temperatures they can take."
+lede_refs: [3, 4, 5, 6, 7]
 reviewer: "agent"
 reviewer_model: "gpt-6.1-terra"
 review_status: "approve"
-review_note: "The draft is supported by the cited findings and is safe to publish."
+review_note: "Reviewer-approved draft, then corrected by hand before publishing."
 references:
   - n: 1
     title: "pubmed.ncbi.nlm.nih.gov"
@@ -25,7 +25,7 @@ references:
     title: "ajol.info"
     url: "https://www.ajol.info/index.php/az/article/view/153578"
     host: "ajol.info"
-    finding: "In a controlled cattle-manure culture study, Perionyx excavatus produced a mean of 1,1 cocoons per worm per day."
+    finding: "In a controlled cattle-manure culture study, Perionyx excavatus produced a mean of 1.1 cocoons per worm per day."
     quote: "Cocoons were produced at a mean rate of 1,1 cocoons per worm per day."
   - n: 3
     title: "academicjournals.org"
@@ -57,17 +57,27 @@ references:
     host: "jdguez.webs.uvigo.es"
     finding: "E. eugeniae and P. excavatus have optimum temperatures around 25°C (77°F), but they died below 9°C (48.2°F) and above 30°C (86°F)."
     quote: "The optimum temperatures for E. eugeniae and P. excavatus were around 25°C (77°F), but they died at temperatures below 9°C (48.2°F) and above 30°C (86°F)."
+  - n: 8
+    title: "avelando.webs.uvigo.es"
+    url: "https://avelando.webs.uvigo.es/pdfs_archivos/Eisenias.pdf"
+    host: "avelando.webs.uvigo.es"
+    finding: "E. andrei is more recommended than E. fetida for vermiculture and vermicomposting because its growth and reproduction rates are higher."
+    quote: "In conclusion, E. fetida and E. andrei are two different biological species with different life histories and this evidence implies some important considerations. In vermiculture and vermicomposting E. andrei is more recommended since its growth and reproduction rates are higher."
 ---
-Trials compared Eudrilus eugeniae and Perionyx excavatus using ground rice straw in one trial and water hyacinth and cow dung in another. [3](#s3) [5](#s5)
+Composting worm species differ in how fast they work and in the temperatures they can take. [3](#s3) [4](#s4) [5](#s5) [6](#s6) [7](#s7)
 
-## Results with different materials
+## Choosing between two close relatives
 
-In the ground rice straw trial, Eudrilus eugeniae reached the study’s decomposition endpoint in 134 days, compared with 171 days for Perionyx excavatus. [3](#s3) The water hyacinth and cow dung trial measured vermicast production instead. [3](#s3) [5](#s5) In that trial, Eudrilus eugeniae produced vermicasts most efficiently, followed by Perionyx excavatus, ahead of Lampito mauritii and Drawida willsi. [5](#s5) In a controlled cattle manure study, Perionyx excavatus produced an average of 1,1 cocoons per worm per day. [2](#s2)
+Eisenia andrei is recommended more than Eisenia fetida for vermiculture and vermicomposting, because its growth and reproduction rates are higher. [8](#s8)
 
 ## Temperatures for Eisenia fetida
 
-For active feeding and reproduction, Eisenia fetida needs bin temperatures between 59 and 77 degrees Fahrenheit, though the range can vary by climate. [4](#s4) Its optimum temperature is 25°C, and the range it can tolerate is wider than its active feeding and reproduction range: 0°C to 35°C. [4](#s4) [6](#s6)
+For active feeding and reproduction, Eisenia fetida needs bin temperatures between 59 and 77 degrees Fahrenheit, though the range can vary by climate. [4](#s4) Another source gives its optimum temperature as 25°C (77°F) and says it tolerates 0°C (32°F) to 35°C (95°F). [6](#s6)
 
 ## Temperatures for two other species
 
-Eudrilus eugeniae and Perionyx excavatus have optimum temperatures around 25°C, but they died below 9°C and above 30°C. [7](#s7) A laboratory trial recorded when Eudrilus eugeniae died at two temperatures above 30°C. [1](#s1) [7](#s7) In that trial, all Eudrilus eugeniae died during the first week at 40.0 degrees C and during the tenth week at 37.5 degrees C. [1](#s1)
+Sources disagree on how much heat Eudrilus eugeniae can take. [1](#s1) [7](#s7) One gives optimum temperatures around 25°C (77°F) for Eudrilus eugeniae and Perionyx excavatus, and says they died below 9°C (48.2°F) and above 30°C (86°F). [7](#s7) A laboratory trial points to a higher limit: at 37.5 degrees C, all Eudrilus eugeniae died in the tenth week, and at 40.0 degrees C in the first week. [1](#s1)
+
+## Results with different materials
+
+In a ground rice straw trial, Eudrilus eugeniae reached the study’s decomposition endpoint in 134 days, compared with 171 days for Perionyx excavatus. [3](#s3) In a water hyacinth and cow dung trial, Eudrilus eugeniae produced vermicasts most efficiently, followed by Perionyx excavatus, ahead of Lampito mauritii and Drawida willsi. [5](#s5) In a controlled cattle manure study, Perionyx excavatus produced an average of 1.1 cocoons per worm per day. [2](#s2)
