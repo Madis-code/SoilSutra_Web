@@ -10,7 +10,7 @@ enableRobotsTXT = true
   # Email sign-up: put the form address from your email service here (see README). Empty = the sign-up block is hidden.
   signupAction = ""
   # A public contact address, shown in the footer and on the About page. Empty = not shown.
-  contactEmail = ""
+  contactEmail = "madiwala.vivek@gmail.com"
   # Guides page: list topics that are planned but not yet published. false = show only published guides.
   showPlannedTopics = true
 
