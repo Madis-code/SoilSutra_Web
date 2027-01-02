@@ -104,8 +104,8 @@ stages:
     level: advanced
     title: { en: "Scale and automation", hi: "विस्तार और स्वचालन" }
     blurb:
-      en: "Moving from a few bins to a production line, what to measure and automate, and the environmental impact at scale."
-      hi: "कुछ डिब्बों से उत्पादन लाइन तक पहुँचना, क्या मापें व स्वचालित करें, और बड़े स्तर पर पर्यावरणीय प्रभाव।"
+      en: "Moving from a few bins to a production line, what to measure and automate, the business side, and the environmental impact at scale."
+      hi: "कुछ डिब्बों से उत्पादन लाइन तक पहुँचना, क्या मापें व स्वचालित करें, कारोबार का पक्ष, और बड़े स्तर पर पर्यावरणीय प्रभाव।"
     topics:
       - key: commercial-systems
         title: { en: "Commercial systems", hi: "व्यावसायिक सिस्टम" }
@@ -115,6 +115,12 @@ stages:
         title: { en: "Automation and control", hi: "स्वचालन और नियंत्रण" }
       - key: economics
         title: { en: "Costs and economics", hi: "लागत और अर्थशास्त्र" }
+      - key: prices-channels
+        title: { en: "Prices and sales channels", hi: "कीमतें और बिक्री के माध्यम" }
+      - key: regulation-subsidies
+        title: { en: "Rules, certification and subsidies", hi: "नियम, प्रमाणन और सब्सिडी" }
+      - key: market-overview
+        title: { en: "Market size and growth", hi: "बाज़ार का आकार और वृद्धि" }
       - key: environmental-impact
         title: { en: "Environmental impact", hi: "पर्यावरणीय प्रभाव" }
 
