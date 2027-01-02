@@ -7,13 +7,13 @@ updated: 2027-01-02
 confidence: high
 sources: 12
 lang: en
-summary: "You can use bedding, texture and smell to decide when to harvest vermicompost."
-lede: "You can use bedding, texture and smell to decide when to harvest vermicompost."
-lede_refs: [3, 4, 7, 11]
+summary: "Vermicompost is a mixture of worm castings and decomposed organic matter. Worms and microbes make it by breaking down organic material."
+lede: "Vermicompost is a mixture of worm castings and decomposed organic matter."
+lede_refs: [1]
 reviewer: "agent"
 reviewer_model: "gpt-6.1-terra"
 review_status: "approve"
-review_note: "The draft is aligned with the findings and distinguishes harvest cues from quality testing and system management times."
+review_note: "Reviewer-approved draft, then reordered by hand so the definition comes first."
 references:
   - n: 1
     title: "extension.oregonstate.edu"
@@ -88,16 +88,16 @@ references:
     finding: "Use both a maturity test and a stability test when judging vermicompost quality rather than relying on stability alone."
     quote: "Therefore, it appears that determining vermicompost quality requires a simultaneous use of maturity and stability tests."
 ---
-You can use bedding, texture and smell to decide when to harvest vermicompost. [3](#s3) [4](#s4) [7](#s7) [11](#s11)
+Vermicompost is a mixture of worm castings and decomposed organic matter. [1](#s1) Worms and microbes make it by breaking down organic material. [2](#s2)
 
-## What to check before harvest
+## What worms and microbes do
 
-When the original bedding is gone, use that as a cue to harvest the finished vermicompost and replace the bedding. [7](#s7) A strong rotting or methane smell signals overfeeding. [4](#s4) Use both a maturity test and a stability test to judge quality, rather than a stability test alone. [12](#s12) The texture cues differ: one describes compost like crumbly chocolate cake, while another describes it as light and fluffy. [3](#s3) [11](#s11) Look for a rich black color and an earthy, fresh smell. [3](#s3) [11](#s11) Finished castings should be dark and feel and smell like garden or forest soil. [4](#s4) Finished vermicompost can still feel wet at harvest if the bin got lots of fruit peels. [8](#s8)
+Worms grind organic material, giving microbes more surface to work on and speeding up decomposition. [2](#s2) As worms move toward fresher feed, microbes take over breaking down the material the worms have already processed. [5](#s5) Mucus that worms release with their castings continues to help microbes grow and stay active. [9](#s9)
 
 ## How long it takes
 
 A worm bin can have enough castings to start harvesting after about 8 weeks without emptying the whole bin. [6](#s6) That is a time for starting harvest, while finished worm compost generally takes about three to six months. [3](#s3) [6](#s6) Management times also differ by system: typically 2-4 months for indoor container systems and 30-60 days for continuous flow reactors. [10](#s10)
 
-## What worms and microbes do
+## How to tell it is ready
 
-Vermicompost is a mix of worm castings and decomposed organic matter. [1](#s1) Worms grind organic material, giving microbes more surface to work on and speeding up decomposition. [2](#s2) As worms move toward fresher feed, microbes take over breaking down the material the worms have already processed. [5](#s5) Mucus that worms release with their castings continues to help microbes grow and stay active. [9](#s9)
+When the original bedding is gone, use that as a cue to harvest the finished vermicompost and replace the bedding. [7](#s7) Look for a rich black color and an earthy, fresh smell, like garden or forest soil. [3](#s3) [4](#s4) [11](#s11) The texture cues differ: one source describes compost like crumbly chocolate cake, while another describes it as light and fluffy. [3](#s3) [11](#s11) Finished vermicompost can still feel wet at harvest if the bin got lots of fruit peels. [8](#s8) A strong rotting or methane smell signals overfeeding. [4](#s4) To judge quality, use both a maturity test and a stability test. [12](#s12)
