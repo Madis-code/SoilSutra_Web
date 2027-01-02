@@ -8,7 +8,8 @@ What this proves (deterministic, no AI involved):
   * the translation was made from the CURRENT English version (same `updated` date)
   * topic, sources, confidence and lede_refs are unchanged
   * every reference keeps its n, title, url, host and quote EXACTLY (quotes stay in the source's own words)
-  * every number in a sentence is unchanged (figures like 50:1 or 12 to 24 cannot drift)
+  * every number in a sentence is unchanged (figures like 50:1 or 12 to 24 cannot drift); a number the English
+    spells out may be written in digits ("five turnings" -> 5), because Hindi guides usually do that
   * every sentence still ends with its source marker, and each paragraph cites the same sources in the same order
   * no links, HTML or Devanagari digits were added
   * nothing was left untranslated (each paragraph and finding contains Devanagari)
@@ -71,6 +72,24 @@ def numbers(text: str):
     return Counter(NUMBER_RE.findall(MARKER_RE.sub("", text)))
 
 
+NUMBER_WORDS = {w: str(n) for n, w in enumerate(
+    "one two three four five six seven eight nine ten eleven twelve".split(), start=1)}
+
+
+def same_numbers(english: str, translated: str) -> bool:
+    """True if no figure was lost or changed, and every extra one is an English number word written in digits."""
+    en, tr = numbers(english), numbers(translated)
+    if en - tr:
+        return False
+    words = re.findall(r"[a-z]+", MARKER_RE.sub("", english).lower())
+    spelled_out = Counter(NUMBER_WORDS[w] for w in words if w in NUMBER_WORDS)
+    extra = Counter()
+    for figure, count in (tr - en).items():
+        for part in re.split(r"[-–]", figure):       # "six to eight weeks" may become 6-8
+            extra[part] += count
+    return not extra - spelled_out
+
+
 def check_pair(en_path: Path, tr_path: Path, lang: str):
     problems = []
     add = problems.append
@@ -100,14 +119,14 @@ def check_pair(en_path: Path, tr_path: Path, lang: str):
         finding = str(b.get("finding", ""))
         if not DEVANAGARI_RE.search(finding):
             add(f"reference {i}: finding is empty or not translated")
-        if numbers(str(a.get("finding", ""))) != numbers(finding):
+        if not same_numbers(str(a.get("finding", "")), finding):
             add(f"reference {i}: numbers in finding differ from English "
                 f"({sorted(numbers(str(a.get('finding', ''))).elements())} vs {sorted(numbers(finding).elements())})")
     for k in ("title", "summary", "lede"):
         v = str(tr_fm.get(k, ""))
         if not DEVANAGARI_RE.search(v):
             add(f"{k} is empty or not translated")
-        elif numbers(str(en_fm.get(k, ""))) != numbers(v):
+        elif not same_numbers(str(en_fm.get(k, "")), v):
             add(f"numbers in {k} differ from English")
 
     # 3. Body, block by block.
@@ -118,7 +137,7 @@ def check_pair(en_path: Path, tr_path: Path, lang: str):
     max_n = len(en_refs)
     for idx, ((kind, en_text), (_, tr_text)) in enumerate(zip(en_blocks, tr_blocks), start=1):
         where = f"block {idx}"
-        if numbers(en_text) != numbers(tr_text):
+        if not same_numbers(en_text, tr_text):
             add(f"{where}: numbers differ from English "
                 f"({sorted(numbers(en_text).elements())} vs {sorted(numbers(tr_text).elements())})")
         if DEVANAGARI_DIGIT_RE.search(tr_text):
