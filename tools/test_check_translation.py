@@ -132,5 +132,28 @@ class Case(unittest.TestCase):
         self.assertEqual(code, 1, out)
 
 
+class SameNumbers(unittest.TestCase):
+    """The live check refused "five turnings" -> "5" and "six to eight weeks" -> "6 से 8" (January 2027)."""
+    EN = "at a minimum of 131 °F for 15 days, with at least five turnings [1](#s1)"
+
+    def setUp(self):
+        sys.path.insert(0, str(HERE))
+        from check_translation import same_numbers
+        self.same = same_numbers
+
+    def test_a_spelled_out_number_may_become_digits_or_stay_a_word(self):
+        self.assertTrue(self.same(self.EN, "कम से कम 131 °F पर 15 दिन, कम से कम 5 बार पलटें [1](#s1)"))
+        self.assertTrue(self.same(self.EN, "कम से कम 131 °F पर 15 दिन, कम से कम पाँच बार पलटें [1](#s1)"))
+        self.assertTrue(self.same("in six to eight weeks", "6 से 8 सप्ताह में"))
+        self.assertTrue(self.same("in six to eight weeks", "6-8 सप्ताह में"))
+
+    def test_lost_changed_or_invented_numbers_are_still_caught(self):
+        self.assertFalse(self.same(self.EN, "कम से कम 131 °F पर, कम से कम 5 बार पलटें"))       # 15 lost
+        self.assertFalse(self.same(self.EN, "कम से कम 131 °F पर 15 दिन, कम से कम 6 बार पलटें"))  # five became 6
+        self.assertFalse(self.same(self.EN, "कम से कम 131 °F पर 15 दिन, 5 बार, 5 दिन"))        # 5 used twice
+        self.assertFalse(self.same("in six to eight weeks", "6 से 9 सप्ताह में"))
+        self.assertFalse(self.same("for 12 to 24 hours", "12-24 घंटे"))                        # digits keep their form
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
